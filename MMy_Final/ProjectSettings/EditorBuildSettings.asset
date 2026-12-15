@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Start.unity
+    guid: 11b0e41a4bac94c8a849c3f0fff17a51
+  - enabled: 1
+    path: Assets/Scenes/Gaunlent Runner.unity
+    guid: ab17d09cc433a4c15940ed500169b50c
+  m_configObjects: {}
